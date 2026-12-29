@@ -7,7 +7,7 @@
 
 **A computer should disappear.**
 
-An open-source, Linux-based desktop built around glassmorphism and minimalism.
+An open-source, Linux-based desktop.
 
 `Public beta expected December 2027. Not yet open to the public.`
 
