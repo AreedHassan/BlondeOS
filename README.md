@@ -76,7 +76,7 @@ Ideas, design feedback and hardware test reports are welcome. Please open an iss
 
 ## Licence
 
-A licence has not been selected yet. One will be added before code contributions are accepted.
+This project is licensed under [GPL-3.0](LICENSE).
 
 ---
 
